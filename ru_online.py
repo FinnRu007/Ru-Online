@@ -118,8 +118,8 @@ class RuOnlineApp(ctk.CTk):
         super().__init__()
 
         self.title("Ru-Online")
-        self.geometry("440x540")
-        self.minsize(400, 500)
+        self.geometry("470x486")
+        self.minsize(430, 470)
         self.configure(fg_color=t.BG)
         try:
             self.iconbitmap(resource_path("icon.ico"))
